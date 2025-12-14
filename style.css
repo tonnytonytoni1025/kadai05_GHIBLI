@@ -1,0 +1,60 @@
+#dictionary-layout {
+    display: flex;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    height: 600px;
+}
+
+.list-panel {
+    width: 30%;
+    overflow-y: auto;
+    /* スクロール可能にする */
+    padding: 10px;
+    background-color: #f8f8f8;
+    border-right: 1px solid #ccc;
+}
+
+.detail-panel {
+    width: 70%;
+    /* 詳細側は全体の70%の幅 */
+    padding: 20px;
+    background-color: white;
+    overflow-y: auto;
+}
+
+/* リストアイテムのデザイン */
+.film-title-item {
+    padding: 10px;
+    /* cursor: pointer; */
+    /* マウスオーバーでクリック可能であることを示す */
+    border-bottom: 1px dashed #eee;
+}
+
+.film-title-item:hover {
+    background-color: #e0e0e0;
+}
+
+.film-title-item.active {
+    background-color: #ddd;
+    /* 選択中の色 */
+    font-weight: bold;
+}
+
+/* 詳細パネル内の画像とテキストのデザイン */
+.detail-panel img {
+    max-width: 300px;
+    height: auto;
+    float: left;
+    /* 画像を左に寄せ、テキストを回り込ませる */
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.detail-panel h2 {
+    color: #0066cc;
+}
+
+.select-message {
+    font-style: italic;
+    color: #666;
+}
